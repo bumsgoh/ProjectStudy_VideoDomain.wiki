@@ -1,1 +1,1 @@
-스터디
+![](https://user-images.githubusercontent.com/34180216/56627285-1a06a180-6680-11e9-8ed0-08879276c980.png)
